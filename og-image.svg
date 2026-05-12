@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Cream background -->
+  <rect width="1200" height="630" fill="#F7F1E8"/>
+
+  <!-- Subtle inner frame -->
+  <rect x="48" y="48" width="1104" height="534"
+        fill="none" stroke="#E3D4C2" stroke-width="1"/>
+
+  <!-- Top overline -->
+  <text x="600" y="275"
+        font-family="-apple-system, 'Helvetica Neue', 'Inter', Arial, sans-serif"
+        font-size="20"
+        fill="#6F5E52"
+        text-anchor="middle"
+        letter-spacing="6"
+        font-weight="500">FEMININE ENERGY  ·  GODDESS PRESENCE</text>
+
+  <!-- Main name -->
+  <text x="600" y="385"
+        font-family="'Cormorant Garamond', Cormorant, Garamond, Georgia, 'Times New Roman', serif"
+        font-size="104"
+        fill="#2B211C"
+        text-anchor="middle"
+        font-weight="300"
+        letter-spacing="-1">Celeste Sovereign</text>
+
+  <!-- Decorative caramel line -->
+  <line x1="560" y1="425" x2="640" y2="425"
+        stroke="#9B6A4E" stroke-width="1"/>
+
+  <!-- Bottom italic tagline -->
+  <text x="600" y="478"
+        font-family="'Cormorant Garamond', Cormorant, Garamond, Georgia, 'Times New Roman', serif"
+        font-size="28"
+        fill="#2B211C"
+        text-anchor="middle"
+        font-style="italic"
+        font-weight="400">Reflections and guidance for women who feel feminine and self-led.</text>
+</svg>
